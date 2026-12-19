@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests/human"]
+
+[tool.mutmut]
+source_paths = ["more_itertools/"]
+pytest_add_cli_args_test_selection = ["tests/human/test_more.py"]
+debug = true
